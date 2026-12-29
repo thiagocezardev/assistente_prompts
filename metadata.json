@@ -1,0 +1,8 @@
+{
+  "name": "Assistente de Prompt",
+  "description": "Transforme prompts simples e rápidos em instruções altamente robustas e eficazes para modelos de IA usando técnicas avançadas de engenharia de prompt.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
